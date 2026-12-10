@@ -1,0 +1,20 @@
+hk-vision-assistant/
+├── docs/            # 方案文档、prompt、参数说明（放咱们这份方案书）
+├── configs/         # 全局配置yaml、YOLO推理配置
+├── src/
+│   ├── capture/     # scrcpy采集模块
+│   ├── bus/         # 消息总线核心
+│   ├── detector/    # YOLO26n推理
+│   ├── tracker/     # ByteTrack
+│   ├── ocr/
+│   ├── state_center/
+│   ├── rule_engine/
+│   ├── llm_plugin/
+│   ├── log/
+│   ├── asr/         # 后续拓展
+│   └── web_panel/   # 前端可视化面板
+├── weights/         # 模型权重（.engine / gguf，gitignore掉，不要上传大模型）
+├── datasets/        # 标注数据集（也要gitignore）
+├── scripts/         # 导出TensorRT、标注辅助脚本
+├── .gitignore
+└── README.md
