@@ -25,7 +25,7 @@
   - [**Plain-Code：AI 时代的“防坑”施工手册**](https://github.com/rikusankun/Plain-Code)（不懂代码，也能用大白话管住 AI 写干净代码）
   - [**Inkstone - 现代化知识付费博客系统**](https://github.com/rikusankun/Inkstone)
 - 🔭 正在开发中：[**基于 Notion 的导航网站 + 博客**](https://github.com/rikusankun/NotionNext)
-- 🌱 当前目标：**全栈能力进阶** + 打造个人数字  IP
+- 🌱 当前目标：**全栈能力进阶** + 打造个人数字 IP
 - 🤝 如果我的项目对你有帮助，欢迎 ⭐ **Follow** 支持！
 - 👨‍💻 全部项目：[GitHub @rikusankun](https://github.com/rikusankun?tab=repositories)
 - 📝 个人数字空间：[rikusankun.vercel.app](https://rikusankun.vercel.app/)
