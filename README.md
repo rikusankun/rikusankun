@@ -1,56 +1,54 @@
-<center>
-  <div style="width: 100%; max-width: 900px; border-radius: 10px; overflow: hidden; height: 220px; background-color: #111;">
-    <img src="https://i.pinimg.com/736x/5f/46/79/5f4679d1da57e52d45787842277c9907.jpg" style="width: 100%; height: 100%; object-fit: cover; object-position: center 50%;" alt="mybanner" />
-  </div>
-</center>
-
-<br>
-
 <div align="center">
-  <a href="https://github.com/rikusankun" target="_blank"><img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="github" style="margin-bottom: 5px;" /></a>
-  <a href="https://x.com/ShanLu16583" target="_blank"><img src="https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=x&logoColor=white" alt="twitter" style="margin-bottom: 5px;" /></a>
-  <a href="https://www.facebook.com/lushanjun" target="_blank"><img src="https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white" alt="facebook" style="margin-bottom: 5px;" /></a>
-  <a href="https://instagram.com/lushanjun1127" target="_blank"><img src="https://img.shields.io/badge/instagram-%23FF0069.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" style="margin-bottom: 5px;" /></a>
-  <a href="https://discordapp.com/users/lushanjun_1127" target="_blank"><img src="https://img.shields.io/badge/discord-%235865F2.svg?&style=for-the-badge&logo=discord&logoColor=white" alt="discord" style="margin-bottom: 5px;" /></a>
+
+# 👋 嗨！我是 陆山君（Riku Sankun）
+
+**🎂 2001 年生 · 🌐 [个人博客：陆间山舍](https://rikusankun.github.io/) · 📖 [Inkstone 付费阅读站](https://rikusankun.vercel.app/)**
+
+一个在本地优先、自托管与 AI 工具之间折腾的独立开发者：搭博客、做工作台、写自动化脚本，也玩 Minecraft 插件与服务器运维。回归纯粹，拒绝臃肿。
+
+<div>
+  <a href="https://github.com/rikusankun"><img src="https://img.shields.io/badge/github-%2324292e.svg?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
+  <a href="https://x.com/ShanLu16583"><img src="https://img.shields.io/badge/x-%23000000.svg?style=for-the-badge&logo=x&logoColor=white" alt="x" /></a>
+  <a href="https://www.facebook.com/lushanjun"><img src="https://img.shields.io/badge/facebook-%232E87FB.svg?style=for-the-badge&logo=facebook&logoColor=white" alt="facebook" /></a>
+  <a href="https://instagram.com/lushanjun1127"><img src="https://img.shields.io/badge/instagram-%23FF0069.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" /></a>
+  <a href="https://discordapp.com/users/lushanjun_1127"><img src="https://img.shields.io/badge/discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="discord" /></a>
 </div>
 
-<h1><center>👋 嗨！我是 陆山君 (Riku Sankun)</center></h1>
-
-> 🎂 2001 年生 | 💻 GitHub: [`@rikusankun`](https://github.com/rikusankun) | 🌐 [博客：Riku's Inkstone](https://rikusankun.vercel.app/)
-
-热爱前端开发与开源创作，擅长 **TypeScript / Python / JavaScript**，正在深入学习 **Next.js、React、Vite、GSAP**，计划拓展 Svelte / Vue 及 Laravel / Django 后端能力。  
-对 **网页交互设计、自动化脚本、AI 与 AIGC 应用** 有浓厚兴趣，也玩过 Minecraft 插件/模组开发与服务器运维 🎮
-
-- 🚀 **核心项目**：
-  - [**Plain-Code：AI 时代的“防坑”施工手册**](https://github.com/rikusankun/Plain-Code)（不懂代码，也能用大白话管住 AI 写干净代码）
-  - [**Inkstone - 现代化知识付费博客系统**](https://github.com/rikusankun/Inkstone)
-- 🔭 正在开发中：[**基于 Notion 的导航网站 + 博客**](https://github.com/rikusankun/NotionNext)
-- 🌱 当前目标：**全栈能力进阶** + 打造个人数字   IP
-- 🤝 如果我的项目对你有帮助，欢迎 ⭐ **Follow** 支持！
-- 👨‍💻 全部项目：[GitHub @rikusankun](https://github.com/rikusankun?tab=repositories)
-- 📝 个人数字空间：[rikusankun.vercel.app](https://rikusankun.vercel.app/)
-- 📫 联系我：Discord `@lushanjun_1127`
-
-## 🛠️ 技能
-
-<div align="center"> 
-  <img src="https://510208.github.io/510208/logos/React.png" alt="React" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/Nextjs.png" alt="Next.js" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/TypeScript.png" alt="TypeScript" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/Vite.png" alt="Vite" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/TaliwindCSS.png" alt="TailwindCSS" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/Python.png" alt="Python" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/Node.js.png" alt="Node.js" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/HTML.png" alt="HTML" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/CSS完全に理解した.png" alt="CSS" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/Figma.png" alt="Figma" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/ArchLinux.png" alt="Arch Linux" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/CloudFlare.png" alt="CloudFlare" height="80" />&nbsp;
-  <img src="https://510208.github.io/510208/logos/Discord.png" alt="Discord" height="80" /> 
 </div>
 
-<br/>
+## 🚀 代表作
+
+| 仓库 | 简介 | 主要栈 |
+| --- | --- | --- |
+| [**酌 zhuo**](https://github.com/rikusankun/zhuo) | 本地优先的 AI 角色扮演工作台：对话、角色卡、世界设定与长期记忆存在本机，每条对话落成 Obsidian 可读的 Markdown 书；接 Ollama 或任意 OpenAI 兼容接口，兼容 SillyTavern 角色卡与世界书 | Rust · React · SQLite · Markdown |
+| [**陆间山舍**](https://github.com/rikusankun/rikusankun.github.io) | 我的个人博客：Windows 排错、自托管工具、Minecraft 开服、本地大模型与生活随笔；Hugo + GitHub Pages，Actions 自动构建部署 | Hugo · Markdown · SCSS |
+| [**Inkstone 砚台**](https://github.com/rikusankun/Inkstone) | 全栈自研的付费阅读平台：Markdown 写作、免费试读、单篇解锁与会员体系，代码全栈开源，个人免费、商业授权 | Next.js · TypeScript · Prisma · PostgreSQL |
+| [**SimplePost**](https://github.com/rikusankun/SimplePost) | 专为长文与微笔记设计的极简 WordPress 主题：逻辑与视图模块化分离，原生 CSS 驱动，无臃肿前端依赖，内置微笔记归档模板 | PHP · WordPress |
+
+## 🛠️ 技能栈
+
+**语言**：TypeScript · Python · Rust · PHP · JavaScript · HTML/CSS · SQL
+
+**前端**：React · Next.js · Vite · Tailwind CSS · Hugo
+
+**后端与数据**：Axum · SQLite · PostgreSQL · Prisma · Docker
+
+**本地与工具**：Ollama · PowerShell · 批处理 · Obsidian · Git
+
+## 🌱 最近在做
+
+- 打磨 **zhuo**：把记忆抽取、Markdown 双向同步与本地模型显存搭配做到稳定闭环
+- 持续写博客：本地模型选型、SillyTavern 搭建调试、Minecraft 服务器排错
+- 整理给自己用的 Vibe Coding 规范与项目交付流程手册
+
+## 📫 联系我
+
+- Discord：`@lushanjun_1127`
+- 博客：<https://rikusankun.github.io/>
+- 全部项目：[GitHub @rikusankun](https://github.com/rikusankun?tab=repositories)
 
 <div align="center">
-  <i>"回归纯粹，拒绝臃肿。用最直白的代码，实现最复杂的逻辑。"</i>
+
+<i>"回归纯粹，拒绝臃肿。用最直白的代码，实现最复杂的逻辑。"</i>
+
 </div>
